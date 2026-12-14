@@ -1,0 +1,362 @@
+{
+  "train_size": 4732,
+  "test_size": 1184,
+  "selected_model": "LinearSVC",
+  "selected_params": {
+    "classifier__C": 10.0,
+    "tfidf__ngram_range": [
+      1,
+      2
+    ]
+  },
+  "test_by_model": {
+    "MultinomialNB": {
+      "accuracy": 0.9771959459459459,
+      "precision": 0.9883381924198251,
+      "recall": 0.93646408839779,
+      "f1": 0.9617021276595744,
+      "roc_auc": 0.9988237824468014,
+      "tn": 818,
+      "fp": 4,
+      "fn": 23,
+      "tp": 339
+    },
+    "LogisticRegression": {
+      "accuracy": 0.9797297297297297,
+      "precision": 0.9884393063583815,
+      "recall": 0.9447513812154696,
+      "f1": 0.9661016949152542,
+      "roc_auc": 0.9985146052613891,
+      "tn": 818,
+      "fp": 4,
+      "fn": 20,
+      "tp": 342
+    },
+    "LinearSVC": {
+      "accuracy": 0.987331081081081,
+      "precision": 0.9859943977591037,
+      "recall": 0.9723756906077348,
+      "f1": 0.9791376912378303,
+      "roc_auc": 0.9991464021185359,
+      "tn": 817,
+      "fp": 5,
+      "fn": 10,
+      "tp": 352
+    },
+    "KNeighborsClassifier": {
+      "accuracy": 0.9738175675675675,
+      "precision": 0.9661971830985916,
+      "recall": 0.9475138121546961,
+      "f1": 0.9567642956764296,
+      "roc_auc": 0.9823096879998925,
+      "tn": 810,
+      "fp": 12,
+      "fn": 19,
+      "tp": 343
+    }
+  },
+  "cv_results": [
+    {
+      "model": "LinearSVC",
+      "params": {
+        "classifier__C": 10.0,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.981081107760934,
+      "recall": 0.9654265600763632,
+      "f1": 0.973149685114322,
+      "f1_std": 0.0024885065281222947
+    },
+    {
+      "model": "MultinomialNB",
+      "params": {
+        "classifier__alpha": 0.01,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.9851859059669946,
+      "recall": 0.9612790836415703,
+      "f1": 0.9730398420784028,
+      "f1_std": 0.0031260694853054113
+    },
+    {
+      "model": "MultinomialNB",
+      "params": {
+        "classifier__alpha": 0.05,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.9830917955897329,
+      "recall": 0.9612766972914926,
+      "f1": 0.9720108073381668,
+      "f1_std": 0.004113754932567079
+    },
+    {
+      "model": "LinearSVC",
+      "params": {
+        "classifier__C": 10.0,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.9796267313204989,
+      "recall": 0.95989261424651,
+      "f1": 0.9696138777518597,
+      "f1_std": 0.0020679728232399007
+    },
+    {
+      "model": "LinearSVC",
+      "params": {
+        "classifier__C": 1.0,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.9816149205987346,
+      "recall": 0.9571268345066221,
+      "f1": 0.9691808459742889,
+      "f1_std": 0.0018921414681235876
+    },
+    {
+      "model": "LinearSVC",
+      "params": {
+        "classifier__C": 1.0,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.9808746738798494,
+      "recall": 0.955745137811717,
+      "f1": 0.9681268764227754,
+      "f1_std": 0.0012855252250960987
+    },
+    {
+      "model": "LogisticRegression",
+      "params": {
+        "classifier__C": 10.0,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.981544719574958,
+      "recall": 0.953669013244243,
+      "f1": 0.9673730245600332,
+      "f1_std": 0.0024734870762439993
+    },
+    {
+      "model": "LogisticRegression",
+      "params": {
+        "classifier__C": 10.0,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.983533603312355,
+      "recall": 0.9481374537644672,
+      "f1": 0.9654860377236929,
+      "f1_std": 0.003690651377346128
+    },
+    {
+      "model": "MultinomialNB",
+      "params": {
+        "classifier__alpha": 0.05,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.982797259497991,
+      "recall": 0.9460589428469156,
+      "f1": 0.9640396554485428,
+      "f1_std": 0.006090812736301366
+    },
+    {
+      "model": "MultinomialNB",
+      "params": {
+        "classifier__alpha": 0.01,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.9862835894885553,
+      "recall": 0.9419186254623554,
+      "f1": 0.9635433893048313,
+      "f1_std": 0.0060129839848827886
+    },
+    {
+      "model": "KNeighborsClassifier",
+      "params": {
+        "classifier__n_neighbors": 3,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.9593978085457546,
+      "recall": 0.9467533707194846,
+      "f1": 0.9530118178262861,
+      "f1_std": 0.0071003412236076684
+    },
+    {
+      "model": "KNeighborsClassifier",
+      "params": {
+        "classifier__n_neighbors": 9,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.9740213769088679,
+      "recall": 0.9315356162749076,
+      "f1": 0.9522864605016409,
+      "f1_std": 0.0023654519969865855
+    },
+    {
+      "model": "KNeighborsClassifier",
+      "params": {
+        "classifier__n_neighbors": 5,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.9685513676098629,
+      "recall": 0.9363727478821143,
+      "f1": 0.9521734895442764,
+      "f1_std": 0.003658268228003112
+    },
+    {
+      "model": "KNeighborsClassifier",
+      "params": {
+        "classifier__n_neighbors": 3,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.9480466773024224,
+      "recall": 0.9439875909795967,
+      "f1": 0.9459748310273894,
+      "f1_std": 0.007310566101256635
+    },
+    {
+      "model": "KNeighborsClassifier",
+      "params": {
+        "classifier__n_neighbors": 5,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.9459280094571298,
+      "recall": 0.9412194248896313,
+      "f1": 0.9435284176931642,
+      "f1_std": 0.004373185929512893
+    },
+    {
+      "model": "KNeighborsClassifier",
+      "params": {
+        "classifier__n_neighbors": 9,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.9452535281920635,
+      "recall": 0.9412194248896313,
+      "f1": 0.9431893449150202,
+      "f1_std": 0.004371374013981655
+    },
+    {
+      "model": "LogisticRegression",
+      "params": {
+        "classifier__C": 1.0,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.9835477987151087,
+      "recall": 0.9038754325259515,
+      "f1": 0.9419737950013234,
+      "f1_std": 0.0032180288280115148
+    },
+    {
+      "model": "LogisticRegression",
+      "params": {
+        "classifier__C": 1.0,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.983366031943129,
+      "recall": 0.896277293879012,
+      "f1": 0.9377339199413326,
+      "f1_std": 0.0062763178214222
+    },
+    {
+      "model": "MultinomialNB",
+      "params": {
+        "classifier__alpha": 1.0,
+        "tfidf__ngram_range": [
+          1,
+          2
+        ]
+      },
+      "precision": 0.9964587718307631,
+      "recall": 0.7807898818756711,
+      "f1": 0.8752910206718347,
+      "f1_std": 0.01727537709477269
+    },
+    {
+      "model": "MultinomialNB",
+      "params": {
+        "classifier__alpha": 1.0,
+        "tfidf__ngram_range": [
+          1,
+          1
+        ]
+      },
+      "precision": 0.998984771573604,
+      "recall": 0.6466006443145209,
+      "f1": 0.7846309249664893,
+      "f1_std": 0.022149195533061907
+    }
+  ],
+  "baseline": {
+    "accuracy": 0.9045608108108109,
+    "precision": 1.0,
+    "recall": 0.6878453038674033,
+    "f1": 0.8150572831423896,
+    "roc_auc": 0.996488150448307,
+    "tn": 822,
+    "fp": 0,
+    "fn": 113,
+    "tp": 249
+  },
+  "selected": {
+    "accuracy": 0.987331081081081,
+    "precision": 0.9859943977591037,
+    "recall": 0.9723756906077348,
+    "f1": 0.9791376912378303,
+    "roc_auc": 0.9991464021185359,
+    "tn": 817,
+    "fp": 5,
+    "fn": 10,
+    "tp": 352
+  }
+}
